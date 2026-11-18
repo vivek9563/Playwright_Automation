@@ -76,5 +76,11 @@ module.exports = defineConfig({
       testMatch: '**/specs/recent-projects.spec.js',
       use: hasSession ? { storageState: sessionFilePath } : {},
     },
+    {
+      name: 'case-studies',
+      testDir: './modules/06_case_studies',
+      testMatch: '**/case-studies.spec.js',
+      use: hasSession ? { storageState: sessionFilePath } : {},
+    },
   ],
 });

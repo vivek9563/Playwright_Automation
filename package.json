@@ -24,7 +24,10 @@
     "generate:recent-projects-excel": "node scripts/excel-utils/projects-excel-utils.js --init",
     "append:recent-projects-excel": "node scripts/excel-utils/projects-excel-utils.js --scope=filter-columns",
     "append:recent-project-details-excel": "node scripts/excel-utils/projects-excel-utils.js --scope=details",
-    "stats:recent-projects-excel": "node scripts/excel-utils/projects-excel-utils.js --stats"
+    "stats:recent-projects-excel": "node scripts/excel-utils/projects-excel-utils.js --stats",
+    "test:case-studies": "npx playwright test --project=case-studies",
+    "generate:case-studies-excel": "node modules/06_case_studies/case-studies-excel-utils.js --init",
+    "stats:case-studies-excel": "node modules/06_case_studies/case-studies-excel-utils.js --stats"
   },
   "keywords": [
     "playwright",

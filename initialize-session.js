@@ -1,7 +1,7 @@
 require('dotenv').config();
 const { chromium } = require('@playwright/test');
-const logger = require('./utils/logger');
-const AuthHelperV2 = require('./utils/auth-helper-v2');
+const logger = require('./scripts/utils/logger');
+const AuthHelperV2 = require('./scripts/utils/auth-helper');
 
 /**
  * Initialize Session Script
